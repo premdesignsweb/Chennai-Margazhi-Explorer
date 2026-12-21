@@ -1,0 +1,14 @@
+[
+  { "id": "vidya-bharathi-mylapore", "name": "Vidya Bharathi", "address": "55, Bheemasena Garden Road, Mylapore, Chennai - 600004",
+    "locality": "Mylapore", "latitude": null, "longitude": null, "website": null, "map_url": null,
+    "aliases": ["VIDYA BHARATHI"],
+    "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf", "last_verified_at": "2026-12-20" },
+  { "id": "narada-gana-sabha-alwarpet", "name": "Narada Gana Sabha Hall", "address": "TTK Road, Alwarpet, Chennai - 600018",
+    "locality": "Alwarpet", "latitude": null, "longitude": null, "website": null, "map_url": null,
+    "aliases": ["NARADA GANA SABHA"],
+    "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf", "last_verified_at": "2026-12-20" },
+  { "id": "madras-sanskrit-college-royapettah", "name": "The Madras Sanskrit College", "address": "84, Royapettah High Road, Chennai - 600004",
+    "locality": "Royapettah", "latitude": null, "longitude": null, "website": null, "map_url": null,
+    "aliases": ["Madras Sanskrit College"],
+    "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf", "last_verified_at": "2026-12-20" }
+]

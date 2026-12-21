@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Palette: deep burgundy, maroon, antique gold, warm ivory, cream, dark charcoal. */
+:root {
+  --bg: #fbf6ea;        /* warm ivory */
+  --surface: #fffdf6;   /* lighter ivory for cards */
+  --tint: #f1e7cc;      /* cream */
+  --ink: #2b2523;       /* dark charcoal */
+  --muted: #62564f;
+  --brand: #7a1f30;     /* burgundy, used for text and links */
+  --solid: #6a1b2a;     /* burgundy, used for filled buttons */
+  --deep: #451120;      /* maroon, header and footer */
+  --on-solid: #fff8e8;
+  --gold: #8a6a1c;      /* antique gold, readable on ivory */
+  --gold-bright: #c9a24a;
+  --line: #e1d3b0;
+}
+.dark {
+  --bg: #171112; --surface: #221a1b; --tint: #2c2123; --ink: #f1e8d8; --muted: #bdae9d;
+  --brand: #e4a6b2; --solid: #8c2a3e; --deep: #2a0b14; --on-solid: #fff8e8; --gold: #d8b45f; --gold-bright: #d8b45f; --line: #43363a;
+}
+
+@theme inline {
+  --color-bg: var(--bg); --color-surface: var(--surface); --color-tint: var(--tint); --color-ink: var(--ink);
+  --color-muted: var(--muted); --color-brand: var(--brand); --color-solid: var(--solid); --color-deep: var(--deep);
+  --color-onsolid: var(--on-solid); --color-gold: var(--gold); --color-goldb: var(--gold-bright); --color-line: var(--line);
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", "Noto Serif Tamil", "Noto Serif Devanagari", Georgia, serif;
+  --font-sans: system-ui, -apple-system, "Segoe UI", "Nirmala UI", "Noto Sans Tamil", "Noto Sans Devanagari", Roboto, sans-serif;
+}
+
+html { background: var(--bg); color-scheme: light; }
+html.dark { color-scheme: dark; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-sans); line-height: 1.6; }
+h1, h2, h3 { font-family: var(--font-serif); letter-spacing: -0.005em; line-height: 1.2; }
+:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 2px; border-radius: 4px; }
+
+/* Printed-invitation double rule, used on the hero panel and section dividers */
+.double-rule { border: 1px solid var(--gold-bright); box-shadow: inset 0 0 0 3px var(--surface), inset 0 0 0 4px var(--gold-bright); }
+.rule { height: 7px; border-top: 1px solid var(--gold-bright); border-bottom: 1px solid var(--gold-bright); opacity: .7; }
+.motif { background-image: radial-gradient(circle at 50% 50%, var(--gold-bright) 0 1.2px, transparent 1.6px); background-size: 22px 22px; opacity: .22; }
+
+.skeleton { background: linear-gradient(90deg, var(--tint), var(--line), var(--tint)); background-size: 200% 100%; animation: shimmer 1.4s linear infinite; border-radius: 10px; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } * { scroll-behavior: auto !important; transition: none !important; } }
+
+.leaflet-container { font-family: var(--font-sans); border-radius: 14px; }
+.venue-pin { background: var(--solid); color: var(--on-solid); border: 2px solid var(--gold-bright); border-radius: 999px 999px 999px 2px; transform: rotate(-45deg); width: 26px; height: 26px; }
